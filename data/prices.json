@@ -1,7 +1,7 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-01T01:49:48.774956+00:00",
+  "updated_at": "2026-12-02T02:04:34.770422+00:00",
   "sources": [
     {
       "name": "IT Energy",
@@ -16,27 +16,6 @@
       "price_per_gallon": 4.19,
       "total_for_100_gallons": 419.0,
       "note": "Published 100-299 gallon price"
-    },
-    {
-      "name": "Purple Fuels",
-      "url": "https://www.purplefuels.com/heating-oil/pricing",
-      "price_per_gallon": 4.19,
-      "total_for_100_gallons": 419.0,
-      "note": "Published 100-299 gallon price"
-    },
-    {
-      "name": "Federal Oil",
-      "url": "https://federal-oil.com/",
-      "price_per_gallon": 4.19,
-      "total_for_100_gallons": 419.0,
-      "note": "Published homepage cash price"
-    },
-    {
-      "name": "Curtiss Oil",
-      "url": "https://curtissoil.com/get-price/",
-      "price_per_gallon": 4.199,
-      "total_for_100_gallons": 419.9,
-      "note": "ZIP-specific 100+ gallon price"
     },
     {
       "name": "Anytime Oil",
@@ -93,6 +72,27 @@
       "price_per_gallon": 4.29,
       "total_for_100_gallons": 429.0,
       "note": "Published 100-gallon minimum homepage price"
+    },
+    {
+      "name": "Purple Fuels",
+      "url": "https://www.purplefuels.com/heating-oil/pricing",
+      "price_per_gallon": 4.29,
+      "total_for_100_gallons": 429.0,
+      "note": "Published 100-299 gallon price"
+    },
+    {
+      "name": "Federal Oil",
+      "url": "https://federal-oil.com/",
+      "price_per_gallon": 4.29,
+      "total_for_100_gallons": 429.0,
+      "note": "Published homepage cash price"
+    },
+    {
+      "name": "Curtiss Oil",
+      "url": "https://curtissoil.com/get-price/",
+      "price_per_gallon": 4.299,
+      "total_for_100_gallons": 429.9,
+      "note": "ZIP-specific 100+ gallon price"
     },
     {
       "name": "Dime Oil",
