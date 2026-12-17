@@ -1,7 +1,7 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-17T05:40:32.744924+00:00",
+  "updated_at": "2026-12-17T12:52:39.505113+00:00",
   "sources": [
     {
       "name": "First Fuel Oil",
@@ -18,32 +18,11 @@
       "note": "Published 100-299 gallon price"
     },
     {
-      "name": "Federal Oil",
-      "url": "https://federal-oil.com/",
-      "price_per_gallon": 3.59,
-      "total_for_100_gallons": 359.0,
-      "note": "Published homepage cash price"
-    },
-    {
       "name": "Anytime Oil",
       "url": "https://anytime-oil.com/get-price/",
       "price_per_gallon": 3.63,
       "total_for_100_gallons": 363.0,
       "note": "ZIP-specific 100-149 gallon price"
-    },
-    {
-      "name": "FJ Boil",
-      "url": "https://www.fjboil.com/get-price/",
-      "price_per_gallon": 3.64,
-      "total_for_100_gallons": 364.0,
-      "note": "ZIP-specific 100-299 gallon price"
-    },
-    {
-      "name": "GG Oil CT",
-      "url": "https://ggoilct.com/get-price/",
-      "price_per_gallon": 3.64,
-      "total_for_100_gallons": 364.0,
-      "note": "ZIP-specific 100-299 gallon price"
     },
     {
       "name": "Incredible Oil & Propane",
@@ -60,13 +39,6 @@
       "note": "ZIP-specific 100-149 gallon price"
     },
     {
-      "name": "Bethany Fuel",
-      "url": "https://www.bethanyfuel.com/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "Published 100-299 gallon homepage price"
-    },
-    {
       "name": "Easy Oil CT",
       "url": "https://www.easyoilct.com/",
       "price_per_gallon": 3.69,
@@ -79,6 +51,27 @@
       "price_per_gallon": 3.69,
       "total_for_100_gallons": 369.0,
       "note": "Published homepage price; 100-gallon minimum"
+    },
+    {
+      "name": "FJ Boil",
+      "url": "https://www.fjboil.com/get-price/",
+      "price_per_gallon": 3.74,
+      "total_for_100_gallons": 374.0,
+      "note": "ZIP-specific 100-299 gallon price"
+    },
+    {
+      "name": "GG Oil CT",
+      "url": "https://ggoilct.com/get-price/",
+      "price_per_gallon": 3.74,
+      "total_for_100_gallons": 374.0,
+      "note": "ZIP-specific 100-299 gallon price"
+    },
+    {
+      "name": "Bethany Fuel",
+      "url": "https://www.bethanyfuel.com/",
+      "price_per_gallon": 3.79,
+      "total_for_100_gallons": 379.0,
+      "note": "Published 100-299 gallon homepage price"
     },
     {
       "name": "Curtiss Oil",
@@ -100,6 +93,13 @@
       "price_per_gallon": 3.899,
       "total_for_100_gallons": 389.9,
       "note": "Published 150+ gallon homepage price"
+    },
+    {
+      "name": "Federal Oil",
+      "url": "https://federal-oil.com/",
+      "price_per_gallon": 5.69,
+      "total_for_100_gallons": 569.0,
+      "note": "Published homepage cash price"
     },
     {
       "name": "Phillips Oil & Propane",
