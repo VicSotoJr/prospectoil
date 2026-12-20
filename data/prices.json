@@ -1,7 +1,7 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-20T11:59:31.818133+00:00",
+  "updated_at": "2026-12-20T17:13:07.241934+00:00",
   "sources": [
     {
       "name": "First Fuel Oil",
@@ -25,32 +25,11 @@
       "note": "Published 100-299 gallon price"
     },
     {
-      "name": "Incredible Oil & Propane",
-      "url": "https://www.incredibleoil.com/home-heating-oil/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "Published 100-299 gallon price"
-    },
-    {
       "name": "Easy Oil CT",
       "url": "https://www.easyoilct.com/",
       "price_per_gallon": 3.69,
       "total_for_100_gallons": 369.0,
       "note": "Published 100-gallon minimum homepage price"
-    },
-    {
-      "name": "IT Energy",
-      "url": "https://itenergyllc.com/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "Published homepage price; 100-gallon minimum"
-    },
-    {
-      "name": "Federal Oil",
-      "url": "https://federal-oil.com/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "Published homepage cash price"
     },
     {
       "name": "Anytime Oil",
@@ -107,6 +86,27 @@
       "price_per_gallon": null,
       "total_for_100_gallons": null,
       "note": "Update failed: RuntimeError: Could not find Phillips 100-gallon price"
+    },
+    {
+      "name": "Incredible Oil & Propane",
+      "url": "https://www.incredibleoil.com/home-heating-oil/",
+      "price_per_gallon": null,
+      "total_for_100_gallons": null,
+      "note": "Update failed: RuntimeError: Could not find Incredible Oil price"
+    },
+    {
+      "name": "IT Energy",
+      "url": "https://itenergyllc.com/",
+      "price_per_gallon": null,
+      "total_for_100_gallons": null,
+      "note": "Update failed: RuntimeError: Could not find IT Energy homepage price"
+    },
+    {
+      "name": "Federal Oil",
+      "url": "https://federal-oil.com/",
+      "price_per_gallon": null,
+      "total_for_100_gallons": null,
+      "note": "Update failed: RuntimeError: Could not find Federal Oil cash price"
     }
   ]
 }
