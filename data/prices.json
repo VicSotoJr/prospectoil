@@ -1,7 +1,7 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-21T14:56:56.920805+00:00",
+  "updated_at": "2026-12-22T00:25:27.365741+00:00",
   "sources": [
     {
       "name": "First Fuel Oil",
@@ -9,13 +9,6 @@
       "price_per_gallon": 3.59,
       "total_for_100_gallons": 359.0,
       "note": "Published 100-299 gallon price"
-    },
-    {
-      "name": "Dime Oil",
-      "url": "https://www.dimeoilco.com/",
-      "price_per_gallon": 3.629,
-      "total_for_100_gallons": 362.9,
-      "note": "Published 150+ gallon homepage price"
     },
     {
       "name": "Purple Fuels",
@@ -93,6 +86,13 @@
       "price_per_gallon": 3.85,
       "total_for_100_gallons": 385.0,
       "note": "Published 100-299 gallon homepage price"
+    },
+    {
+      "name": "Dime Oil",
+      "url": "https://www.dimeoilco.com/",
+      "price_per_gallon": 3.859,
+      "total_for_100_gallons": 385.9,
+      "note": "Published 150+ gallon homepage price"
     },
     {
       "name": "Omni Energy",
