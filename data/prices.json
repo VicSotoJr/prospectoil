@@ -1,8 +1,15 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-24T05:54:59.101533+00:00",
+  "updated_at": "2026-12-24T13:42:30.360140+00:00",
   "sources": [
+    {
+      "name": "Federal Oil",
+      "url": "https://federal-oil.com/",
+      "price_per_gallon": 3.64,
+      "total_for_100_gallons": 364.0,
+      "note": "Published homepage cash price"
+    },
     {
       "name": "First Fuel Oil",
       "url": "https://www.firstfueloil.com/",
@@ -23,13 +30,6 @@
       "price_per_gallon": 3.69,
       "total_for_100_gallons": 369.0,
       "note": "Published homepage price; 100-gallon minimum"
-    },
-    {
-      "name": "Federal Oil",
-      "url": "https://federal-oil.com/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "Published homepage cash price"
     },
     {
       "name": "Anytime Oil",
@@ -74,18 +74,25 @@
       "note": "Published 150+ gallon homepage price"
     },
     {
+      "name": "Bethany Fuel",
+      "url": "https://www.bethanyfuel.com/",
+      "price_per_gallon": 3.89,
+      "total_for_100_gallons": 389.0,
+      "note": "Published 100-299 gallon homepage price"
+    },
+    {
+      "name": "Omni Energy",
+      "url": "https://myomnienergy.com/",
+      "price_per_gallon": 3.89,
+      "total_for_100_gallons": 389.0,
+      "note": "Published per-gallon homepage price"
+    },
+    {
       "name": "Curtiss Oil",
       "url": "https://curtissoil.com/get-price/",
       "price_per_gallon": 3.93,
       "total_for_100_gallons": 393.0,
       "note": "ZIP-specific 100+ gallon price"
-    },
-    {
-      "name": "Omni Energy",
-      "url": "https://myomnienergy.com/",
-      "price_per_gallon": 3.98,
-      "total_for_100_gallons": 398.0,
-      "note": "Published per-gallon homepage price"
     },
     {
       "name": "Easy Oil CT",
@@ -100,13 +107,6 @@
       "price_per_gallon": null,
       "total_for_100_gallons": null,
       "note": "Update failed: RuntimeError: Could not find Phillips 100-gallon price"
-    },
-    {
-      "name": "Bethany Fuel",
-      "url": "https://www.bethanyfuel.com/",
-      "price_per_gallon": null,
-      "total_for_100_gallons": null,
-      "note": "Update failed: ConnectionError: HTTPSConnectionPool(host='www.bethanyfuel.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.bethanyfuel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"
     }
   ]
 }
