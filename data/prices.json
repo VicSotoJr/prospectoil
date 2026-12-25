@@ -1,13 +1,13 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-25T13:33:20.369135+00:00",
+  "updated_at": "2026-12-25T22:46:06.720164+00:00",
   "sources": [
     {
       "name": "Federal Oil",
       "url": "https://federal-oil.com/",
-      "price_per_gallon": 3.59,
-      "total_for_100_gallons": 359.0,
+      "price_per_gallon": 3.49,
+      "total_for_100_gallons": 349.0,
       "note": "Published homepage cash price"
     },
     {
