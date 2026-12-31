@@ -1,13 +1,13 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2026-12-30T23:31:51.686136+00:00",
+  "updated_at": "2026-12-31T06:02:07.598277+00:00",
   "sources": [
     {
       "name": "Federal Oil",
       "url": "https://federal-oil.com/",
-      "price_per_gallon": 3.49,
-      "total_for_100_gallons": 349.0,
+      "price_per_gallon": 3.39,
+      "total_for_100_gallons": 339.0,
       "note": "Published homepage cash price"
     },
     {
@@ -16,6 +16,20 @@
       "price_per_gallon": 3.59,
       "total_for_100_gallons": 359.0,
       "note": "Published 100-299 gallon price"
+    },
+    {
+      "name": "FJ Boil",
+      "url": "https://www.fjboil.com/get-price/",
+      "price_per_gallon": 3.59,
+      "total_for_100_gallons": 359.0,
+      "note": "ZIP-specific 100-299 gallon price"
+    },
+    {
+      "name": "GG Oil CT",
+      "url": "https://ggoilct.com/get-price/",
+      "price_per_gallon": 3.59,
+      "total_for_100_gallons": 359.0,
+      "note": "ZIP-specific 100-299 gallon price"
     },
     {
       "name": "Purple Fuels",
@@ -53,25 +67,11 @@
       "note": "Published 100-299 gallon homepage price"
     },
     {
-      "name": "FJ Boil",
-      "url": "https://www.fjboil.com/get-price/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "ZIP-specific 100-299 gallon price"
-    },
-    {
       "name": "Easy Oil CT",
       "url": "https://www.easyoilct.com/",
       "price_per_gallon": 3.69,
       "total_for_100_gallons": 369.0,
       "note": "Published 100-gallon minimum homepage price"
-    },
-    {
-      "name": "GG Oil CT",
-      "url": "https://ggoilct.com/get-price/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "ZIP-specific 100-299 gallon price"
     },
     {
       "name": "Omni Energy",
