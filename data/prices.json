@@ -1,7 +1,7 @@
 {
   "zip": "06712",
   "gallons": 100,
-  "updated_at": "2027-01-01T19:45:56.954650+00:00",
+  "updated_at": "2027-01-02T05:54:08.957533+00:00",
   "sources": [
     {
       "name": "First Fuel Oil",
@@ -37,13 +37,6 @@
       "price_per_gallon": 3.69,
       "total_for_100_gallons": 369.0,
       "note": "Published 100-299 gallon price"
-    },
-    {
-      "name": "Bethany Fuel",
-      "url": "https://www.bethanyfuel.com/",
-      "price_per_gallon": 3.69,
-      "total_for_100_gallons": 369.0,
-      "note": "Published 100-299 gallon homepage price"
     },
     {
       "name": "FJ Boil",
@@ -100,6 +93,13 @@
       "price_per_gallon": 3.79,
       "total_for_100_gallons": 379.0,
       "note": "ZIP-specific 100-149 gallon price"
+    },
+    {
+      "name": "Bethany Fuel",
+      "url": "https://www.bethanyfuel.com/",
+      "price_per_gallon": 3.79,
+      "total_for_100_gallons": 379.0,
+      "note": "Published 100-299 gallon homepage price"
     },
     {
       "name": "Phillips Oil & Propane",
